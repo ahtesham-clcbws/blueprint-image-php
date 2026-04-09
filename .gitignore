@@ -1,0 +1,11 @@
+/.agent/
+/vendor
+/composer.lock
+.env
+.idea
+.vscode
+*.png
+!demo_*.png
+!final_looped_report.png
+.phpunit.result.cache
+.DS_Store

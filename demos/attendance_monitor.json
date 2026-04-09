@@ -1,0 +1,256 @@
+{
+    "width": 800,
+    "height": 700,
+    "layout": {
+        "type": "div",
+        "props": {
+            "style": {
+                "display": "flex",
+                "flexDirection": "column",
+                "backgroundColor": "#f8fafc",
+                "padding": 30,
+                "width": 800
+            },
+            "children": [
+                {
+                    "type": "div",
+                    "props": {
+                        "style": {
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "alignItems": "center",
+                            "paddingBottom": 20,
+                            "borderBottom": "2px solid #e2e8f0"
+                        },
+                        "children": [
+                            {
+                                "type": "img",
+                                "props": {
+                                    "src": "/home/ahtesham/.gemini/antigravity/brain/24e5a953-16fc-4e31-8191-7b3afaa35837/school_icon_1775729441162.png",
+                                    "style": {
+                                        "width": 50,
+                                        "height": 50,
+                                        "marginRight": 20
+                                    }
+                                }
+                            },
+                            {
+                                "type": "div",
+                                "props": {
+                                    "style": {
+                                        "display": "flex",
+                                        "flexDirection": "column"
+                                    },
+                                    "children": [
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "fontSize": 24,
+                                                    "color": "#1e293b"
+                                                },
+                                                "children": "THE GRAND SCHOOL ACADEMY"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "fontSize": 12,
+                                                    "color": "#64748b",
+                                                    "marginTop": 5
+                                                },
+                                                "children": "CAMPUS INTELLIGENCE • Strategic Operational Monitor"
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "type": "div",
+                    "props": {
+                        "style": {
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "marginTop": 30,
+                            "backgroundColor": "#ffffff",
+                            "borderRadius": 12,
+                            "padding": 20,
+                            "border": "1px solid #e2e8f0"
+                        },
+                        "children": [
+                            {
+                                "type": "div",
+                                "props": {
+                                    "style": {
+                                        "display": "flex",
+                                        "flexDirection": "row",
+                                        "paddingBottom": 15,
+                                        "borderBottom": "1px solid #f1f5f9"
+                                    },
+                                    "children": [
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 150,
+                                                    "fontSize": 10,
+                                                    "color": "#94a3b8"
+                                                },
+                                                "children": "CLASS"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 150,
+                                                    "fontSize": 10,
+                                                    "color": "#94a3b8"
+                                                },
+                                                "children": "RATIO"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 300,
+                                                    "fontSize": 10,
+                                                    "color": "#94a3b8"
+                                                },
+                                                "children": "ATTENDANCE"
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "div",
+                                "props": {
+                                    "style": {
+                                        "display": "flex",
+                                        "flexDirection": "row",
+                                        "alignItems": "center",
+                                        "padding": "15 0",
+                                        "borderBottom": "1px solid #f1f5f9"
+                                    },
+                                    "children": [
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 150,
+                                                    "fontSize": 14,
+                                                    "color": "#1e293b"
+                                                },
+                                                "children": "Nursery - A"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 150,
+                                                    "fontSize": 14,
+                                                    "color": "#1e293b"
+                                                },
+                                                "children": "42 / 45"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 300,
+                                                    "height": 10,
+                                                    "backgroundColor": "#f1f5f9",
+                                                    "borderRadius": 5
+                                                },
+                                                "children": [
+                                                    {
+                                                        "type": "div",
+                                                        "props": {
+                                                            "style": {
+                                                                "width": 280,
+                                                                "height": 10,
+                                                                "backgroundColor": "#0891b2",
+                                                                "borderRadius": 5
+                                                            }
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "div",
+                                "props": {
+                                    "style": {
+                                        "display": "flex",
+                                        "flexDirection": "row",
+                                        "alignItems": "center",
+                                        "padding": "15 0"
+                                    },
+                                    "children": [
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 150,
+                                                    "fontSize": 14,
+                                                    "color": "#1e293b"
+                                                },
+                                                "children": "Grade 10"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 150,
+                                                    "fontSize": 14,
+                                                    "color": "#1e293b"
+                                                },
+                                                "children": "48 / 50"
+                                            }
+                                        },
+                                        {
+                                            "type": "div",
+                                            "props": {
+                                                "style": {
+                                                    "width": 300,
+                                                    "height": 10,
+                                                    "backgroundColor": "#f1f5f9",
+                                                    "borderRadius": 5
+                                                },
+                                                "children": [
+                                                    {
+                                                        "type": "div",
+                                                        "props": {
+                                                            "style": {
+                                                                "width": 288,
+                                                                "height": 10,
+                                                                "backgroundColor": "#0891b2",
+                                                                "borderRadius": 5
+                                                            }
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
